@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi, I'm Utkarsh 👋</h1>
   <h3>Data Scientist | MS Data Science @ UW | IIT Bombay</h3>
-  <p>I build LLM systems, NLP pipelines and forecasting models, most recently for flight operations at Air India.</p>
+  <p>An engineer by education and a data scientist by role, most interested in where the two meet.</p>
 
   <a href="https://www.linkedin.com/in/utkarsh-gupta1209/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn"></a>
   <a href="mailto:utg1209@uw.edu"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
@@ -12,7 +12,13 @@
 
 ### 👨‍💻 About me
 
-* 🎓 Doing an **MS in Data Science** at the **University of Washington, Seattle** (Sep 2026 to Jun 2028). B.Tech in Chemical Engineering with a CS minor from **IIT Bombay**.
+I adapt to whatever domain the problem lives in. The common thread in my work is that I start with the problem and then pick the tool, not the other way around. Moving between chemistry, aviation, remote sensing and public health has made me good at translating a problem statement from one field into another.
+
+I enjoy hands-on work that turns ML into something people actually use day to day.
+
+📫 I'm **looking for internships**. If you're working on **LLMs, applied ML, interpretable AI or AI for science**, I'd like to hear from you.
+
+* 🎓 **MS in Data Science**, University of Washington, Seattle (Sep 2026 to Jun 2028). B.Tech in Chemical Engineering with a CS minor, **IIT Bombay**.
 * 💼 Data Scientist at **Air India (Tata Group)** from Nov 2024 to Sep 2026, working on LLM chatbots, NLP pipelines and route-level demand forecasting.
 * 🏆 Led a 7-person team that won **Medic Mobile's track at AWS Breaking Barriers 2026** (top 12 in the US).
 * 📄 Paper on hyperspectral unmixing with Prof. Soumyashree Kar, accepted as an oral presentation at **IEEE IGARSS 2026**.
